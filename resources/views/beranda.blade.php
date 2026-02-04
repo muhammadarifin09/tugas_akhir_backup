@@ -18,7 +18,7 @@
     <div class="row min-vh-100 align-items-center">
       <div class="col-lg-8 col-md-10 mx-auto text-center text-dark" data-aos="fade-up" data-aos-duration="1000">
         <h1 class="hero-title fw-bold mb-4">
-          Selamat Datang di 
+          Welcqome to
           <span class="text-red">Juragan 96 Resto</span>
         </h1>
         <p class="hero-subtitle lead mb-5">
